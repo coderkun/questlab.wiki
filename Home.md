@@ -11,11 +11,3 @@ To generalise the concept and to make it available to other faculties and course
 * Kathrin Knautz (project management)
 * Oliver Hanraths (implementation)
 * Daniel Miskovic (user interface)
-
-## Installation
-
-Installation Guide
-
-## Database
-
-Database Handling
